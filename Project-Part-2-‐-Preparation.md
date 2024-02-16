@@ -1,6 +1,6 @@
 [Product Backlog](https://github.com/orgs/CMPUT301W24T14/projects/1/views/1)
 
-User Interface Mockup
+[User Interface Mockup](https://github.com/CMPUT301W24T14/The-Cobra-Chickens/blob/main/doc/UI_Mockup.png?raw=true)
 
 Storyboard Sequences
 
