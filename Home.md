@@ -1,9 +1,18 @@
-# Project Description
+## Project Description
 
 You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the following goals. Your design must be flexible enough to allow developers to extend or migrate it.
 
 Create an event management system where attendees check in using QR codes on their mobile devices. Organizers can track attendance, manage event details, and send notifications.
 
-# [Project Part 2 Deliverables](https://github.com/CMPUT301W24T14/The-Cobra-Chickens/wiki/Project-Part-2-%E2%80%90-Preparation)
+## Project Part 2 - Preparation
+Deliverables:
+
+[Product Backlog](https://github.com/orgs/CMPUT301W24T14/projects/1/views/1)
+
+[User Interface Mockup](https://github.com/CMPUT301W24T14/The-Cobra-Chickens/blob/main/doc/UI_Mockup.png?raw=true)
+
+[Storyboard Sequences](https://github.com/CMPUT301W24T14/The-Cobra-Chickens/blob/main/doc/UI%20Storyboard%20final.jpg?raw=true)
+
+[CRC Cards](https://github.com/CMPUT301W24T14/The-Cobra-Chickens/blob/aeebc408e327f843a56502b261d993c8378c47ae/doc/CRCcards.png?raw=true)
 
 
