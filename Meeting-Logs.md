@@ -10,5 +10,5 @@
 
 ## 02/15/2024
 * Purpose: Complete and upload CRC Cards, finalize UI decisions, plan to update storyboard sequences, discuss Saturday meeting to assign tasks, complete product backlog story points and risk assessment
-* What was done: Completed and uploaded CRC Cards, project part 2 wiki page updated, Saturday (02/17/2024) discord meeting planned
+* What was done: Completed and uploaded CRC Cards, completed product backlog requirements, project part 2 wiki page updated, Saturday (02/17/2024) discord meeting planned
 * Attendees: Austin, Camille, Danic, Priyanshu, Zee
