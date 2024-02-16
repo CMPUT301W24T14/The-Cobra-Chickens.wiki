@@ -7,3 +7,8 @@
 * Purpose: Go over everyone's individual UI designs and finalize thoughts regarding how it will look, ask mentor questions regarding project part 2 submission requirements (is the UI mock-up and storyboard sequence uploaded as two separate files?), ask mentor (TA) questions to clarify certain user stories, discuss future meeting plans.
 * What was done: First stand-up meeting with mentor. We each discussed what we had done in the past week individually, and our plans for next week. Planned to have UI mock-up and storyboard sequence done by wednesday evening (Priyanshu & Zee) so that we can create CRC cards together in our Thursday meeting.
 * Attendees: All members
+
+## 02/15/2024
+* Purpose: Complete and upload CRC Cards, finalize UI decisions, plan to update storyboard sequences, discuss Saturday meeting to assign tasks, complete product backlog story points and risk assessment
+* What was done: Completed and uploaded CRC Cards, project part 2 wiki page updated, Saturday (02/17/2024) discord meeting planned
+* Attendees: Austin, Camille, Danic, Priyanshu, Zee
