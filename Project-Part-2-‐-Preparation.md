@@ -4,6 +4,6 @@ User Interface Mockup
 
 Storyboard Sequences
 
-CRC Cards
+![](https://github.com/CMPUT301W24T14/The-Cobra-Chickens/blob/aeebc408e327f843a56502b261d993c8378c47ae/doc/CRCcards.png?raw=true)
 
 
