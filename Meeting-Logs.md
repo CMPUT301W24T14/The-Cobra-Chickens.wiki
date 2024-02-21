@@ -12,3 +12,8 @@
 * Purpose: Complete and upload CRC Cards, finalize UI decisions, plan to update storyboard sequences, discuss Saturday meeting to assign tasks, complete product backlog story points and risk assessment
 * What was done: Completed and uploaded CRC Cards, completed product backlog requirements, project part 2 wiki page updated, Saturday (02/17/2024) discord meeting planned
 * Attendees: Austin, Camille, Danic, Priyanshu, Zee
+
+## 02/17/2024 (Online)
+* Purpose: Assign tasks, discuss project plans for reading week
+* What was done: Two groups were created, one to handle attendee user stories (Josiah, Priyanshu, Zee), and another to handle organizer user stories (Austin, Camille, Danic). Tasks in the product backlog to be released at the half-way checkpoint were assigned to the appropriate group. Zee made plans to create an Android Studio project and move it to the root of our repository so that we may begin working on the project.
+* Attendees: Austin, Camille, Danic, Priyanshu, Zee
