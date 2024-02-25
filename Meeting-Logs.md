@@ -20,5 +20,5 @@
 
 ## 02/25/2024 (Online)
 * Purpose: Reading week recap and discussion
-* What was done: 
-* Attendees: 
+* What was done: Discussed project part 2 feedback, went over what was done during reading week
+* Attendees: Austin, Camille, Danic, Josiah
