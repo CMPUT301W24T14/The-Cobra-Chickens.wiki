@@ -22,3 +22,8 @@
 * Purpose: Reading week recap and discussion
 * What was done: Discussed project part 2 feedback, went over what was done during reading week
 * Attendees: Austin, Camille, Danic, Josiah
+
+## 02/27/2024 
+* Purpose: First stand-up meeting with mentor and discuss revision of UI based on received feedback
+* What was done: Stand-up meeting where each member talked about what they did over the break and challenges, made deadline for project part 3 on Wednesday, March 5th (in order to receive mentor feedback before the actual deadline)
+* Attendees: Camille, Danic, Josiah, Zee
