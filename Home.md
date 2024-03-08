@@ -4,6 +4,17 @@ You are to design and implement a simple, attractive, and easy-to-use Android ap
 
 Create an event management system where attendees check in using QR codes on their mobile devices. Organizers can track attendance, manage event details, and send notifications.
 
+# Project Part 3 - Half-way Checkpoint
+Deliverables:
+
+[Updated Product Backlog] (https://github.com/orgs/CMPUT301W24T14/projects)
+
+[Updated User Interface Mockup] 
+
+[Updated Storyboard Sequences]
+
+[UML Diagram] 
+
 # Project Part 2 - Preparation
 Deliverables:
 
