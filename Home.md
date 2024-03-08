@@ -7,7 +7,7 @@ Create an event management system where attendees check in using QR codes on the
 # Project Part 3 - Half-way Checkpoint
 Deliverables:
 
-[Updated Product Backlog] (https://github.com/orgs/CMPUT301W24T14/projects)
+[Updated Product Backlog](https://github.com/orgs/CMPUT301W24T14/projects)
 
 [Updated User Interface Mockup] 
 
