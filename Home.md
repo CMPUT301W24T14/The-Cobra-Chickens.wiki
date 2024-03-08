@@ -11,7 +11,7 @@ Deliverables:
 
 [Updated User Interface Mockup](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Full%20UI%20Mockup%20Part3.png)
 
-[Updated Storyboard Sequences]
+[Updated Storyboard Sequences](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/UI%20Storyboard%20final.jpg)
 
 [UML Diagram] 
 
