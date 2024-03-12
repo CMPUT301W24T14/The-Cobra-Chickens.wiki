@@ -27,3 +27,13 @@
 * Purpose: First stand-up meeting with mentor and discuss revision of UI based on received feedback
 * What was done: Stand-up meeting where each member talked about what they did over the break and challenges, made deadline for project part 3 on Wednesday, March 5th (in order to receive mentor feedback before the actual deadline)
 * Attendees: Camille, Danic, Josiah, Zee
+
+## 02/29/2024 
+* Purpose: General check-in and plans for project part 3 
+* What was done: Discussed what needed to be done (an event creation page, updated home page) in order for Josiah to start on the QR aspect of the app, team members updated each other on their progress
+* Attendees: All members
+
+## 03/05/2024 
+* Purpose: Second stand-up meeting with mentor 
+* What was done: Discussed progress with current progress for project part 3, addressed concerns regarding admin features, planned to ask Dr. Hindle for clarification on these admin features in class the following day
+* Attendees: All members
