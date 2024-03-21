@@ -37,3 +37,41 @@
 * Purpose: Second stand-up meeting with mentor 
 * What was done: Discussed progress with current progress for project part 3, addressed concerns regarding admin features, planned to ask Dr. Hindle for clarification on these admin features in class the following day
 * Attendees: All members
+
+## 03/12/2025
+* Purpose: Project part 3 demo
+* What was done: Demonstrated the app to mentor, observed that the app crashed upon attempted to join an event that was created by the user and planned to add more null checks to the code by the next meeting
+* Attendees: All members
+
+## 03/14/2025 (Online)
+* Purpose: General check in and discussion of weekend plans (in terms of working on the project)
+* What was done: Zee planned to complete US 04.01.01, US 04.04.01, US 04.03.01, Priyanshu is continuously working on US 01.03.01, US 02.03.01, Camille and/or Josiah planned to research and begin working on: US 03.02.01, US 01.08.01 
+* Attendees: Camille, Josiah, Priyanshu, Zee
+
+## 03/19/2024
+* Purpose: Third stand-up meeting with mentor
+* What was done: Project part 3 feedback addressed, discussed what we've done in the past week, final code base deadline was set to March 28th (all remaining 11 user stories must be completed by this date)
+* Attendees: Camille, Danic, Zee
+
+**General Due Dates and Plans:**
+* _March 28_ → Code base and all required functionality due
+* _April 2_ → Beautification, general clean up, tests (?), DEMO during lab time
+* _April 2_ - _April 5_ → Complete deliverables (UML, updated UI mockup + storyboard, testing, documentation)
+* _April 6_ - _April 7_ → Address any outstanding issues, general clean up
+* _April 8_ → Part 4 demo planning + rehearsal 
+
+## 03/21/2025 (Online)
+* Purpose: General check in and progress discussion, division of task for MARCH 28th completed code base deadline (**all remaining 11 user stories must be done by March 28th**) 
+* Tasks to complete by 03/28/2024 (_Assignees are subject to change._):  
+* * US 01.03.01 (Sending notifications) - Priyanshu (Button and edittext to be added in OragnizerEventViewActivity by Camille)
+* * US 02.03.01 (Receiving notifications) - Priyanshu 
+* * US 03.02.01 (Geolocation enable/disable) - Camille and/or Josiah 
+* * US 01.08.01 (View check-in geolocation) - Camille and/or Josiah
+* * US 01.01.01 (Check-in QR code generation) 
+* * US 01.07.01 (Promo QR code generation)
+* * US 01.01.02 (Option to re-use QR codes)
+* * US 01.04.01 (Event poster uploading) - Austin
+* * US 01.05.01 (Track attendance + milestone notifications)
+* * US 01.06.01 (Share/export QR code)
+* * US 01.09.01 (Track # of check-ins) 
+* Attendees: Austin, Camille, Danic, Josiah, Zee 
