@@ -38,12 +38,12 @@
 * What was done: Discussed progress with current progress for project part 3, addressed concerns regarding admin features, planned to ask Dr. Hindle for clarification on these admin features in class the following day
 * Attendees: All members
 
-## 03/12/2025
+## 03/12/2024
 * Purpose: Project part 3 demo
 * What was done: Demonstrated the app to mentor, observed that the app crashed upon attempted to join an event that was created by the user and planned to add more null checks to the code by the next meeting
 * Attendees: All members
 
-## 03/14/2025 (Online)
+## 03/14/2024 (Online)
 * Purpose: General check in and discussion of weekend plans (in terms of working on the project)
 * What was done: Zee planned to complete US 04.01.01, US 04.04.01, US 04.03.01, Priyanshu is continuously working on US 01.03.01, US 02.03.01, Camille and/or Josiah planned to research and begin working on: US 03.02.01, US 01.08.01 
 * Attendees: Camille, Josiah, Priyanshu, Zee
@@ -60,7 +60,7 @@
 * _April 6_ - _April 7_ → Address any outstanding issues, general clean up
 * _April 8_ → Part 4 demo planning + rehearsal 
 
-## 03/21/2025 (Online)
+## 03/21/2024 (Online)
 * Purpose: General check in and progress discussion, division of task for MARCH 28th completed code base deadline (**all remaining 11 user stories must be done by March 28th**) 
 * Tasks to complete by 03/28/2024 (_Assignees are subject to change._):  
 * * US 01.03.01 (Sending notifications) - Priyanshu (Button and edittext to be added in OragnizerEventViewActivity by Camille)
