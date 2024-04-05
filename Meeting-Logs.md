@@ -63,7 +63,7 @@
 ## 03/21/2024 (Online)
 * Purpose: General check in and progress discussion, division of task for MARCH 28th completed code base deadline (**all remaining 11 user stories must be done by March 28th**) 
 * Tasks to complete by 03/28/2024 (_Assignees are subject to change._):  
-* * US 01.03.01 (Sending notifications) - Priyanshu (Button and edittext to be added in OragnizerEventViewActivity by Camille)
+* * US 01.03.01 (Sending notifications) - Priyanshu
 * * US 02.03.01 (Receiving notifications) - Priyanshu 
 * * US 03.02.01 (Geolocation enable/disable) - Camille and/or Josiah 
 * * US 01.08.01 (View check-in geolocation) - Camille and/or Josiah
@@ -75,3 +75,31 @@
 * * US 01.06.01 (Share/export QR code)
 * * US 01.09.01 (Track # of check-ins) 
 * Attendees: Austin, Camille, Danic, Josiah, Zee 
+
+## 03/26/2024 
+* Purpose: Stand-up meeting with mentor, let him know our plan for having the app done by 03/28/2024, clarified user stories 
+* Completed stories:  
+* * ~~US 01.06.01~~ 
+* * ~~US 01.01.01~~ 
+* * ~~US 03.02.01~~  
+* * ~~US 02.03.01~~ 
+* Remaining: 
+* * US 01.03.01, US 01.08.01, US 01.07.01, US 01.01.02, US 01.04.01, US 01.05.01, US 01.09.01 
+* Attendees: All members 
+
+## 03/28/2024
+* Purpose: General group check in, update each other on progress w/ user stories 
+* What was done: Discussed issues with notifications and maps, planned to address issues with TA in the next lab meeting, no progress with remaining user stories 
+* The attempted completion deadline of 03/28/2024 was unfortunately not met --> new code base completion deadline set: 04/05/2024 
+* Attendees: Austin, Camille, Danic, Josiah, Priyanshu 
+
+## 04/02/2024 
+* Purpose: Stand-up meeting with mentor 
+* What was done: discussed remaining user stories, clarified map questions, discussed testing questions regarding scanning QR codes (still waiting on a response currently) 
+* The 7 remaining user stories are still yet to be completed 
+* Attendees: Camille, Danic, Josiah, Priyanshu 
+
+## 04/04/2024 (Online)
+* Purpose: General check in
+* What was done: 
+* Attendees: Austin, Camille, Josiah, Priyanshu
