@@ -13,7 +13,7 @@ Deliverables:
 
 [Project Part 4 Storyboard Sequences]
 
-[Project Part 4 UML Diagram]
+[Project Part 4 UML Diagram](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/Developer/doc/Project_Part_4_UML_Diagram_301_Team14.png)
 
 # Project Part 3 - Half-way Checkpoint
 Deliverables:
