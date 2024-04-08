@@ -4,16 +4,27 @@ You are to design and implement a simple, attractive, and easy-to-use Android ap
 
 Create an event management system where attendees check in using QR codes on their mobile devices. Organizers can track attendance, manage event details, and send notifications.
 
+# Project Part 4 - Final Checkpoint
+Deliverables:
+
+[Product Backlog](https://github.com/orgs/CMPUT301W24T14/projects/1)
+
+[Project Part 4 User Interface Mockup]
+
+[Project Part 4 Storyboard Sequences]
+
+[Project Part 4 UML Diagram]
+
 # Project Part 3 - Half-way Checkpoint
 Deliverables:
 
-[Updated Product Backlog](https://github.com/orgs/CMPUT301W24T14/projects/1)
+[Product Backlog](https://github.com/orgs/CMPUT301W24T14/projects/1)
 
-[Updated User Interface Mockup](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Full%20UI%20Mockup%20Part3.png)
+[Project Part 3 User Interface Mockup](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Full%20UI%20Mockup%20Part3.png)
 
-[Updated Storyboard Sequences](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/StoryBoardPart3.png)
+[Project Part 3 Storyboard Sequences](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/StoryBoardPart3.png)
 
-[UML Diagram](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/bce881452e12173fbd0059c28695f1b69418d0f5/doc/Project%20Part%203%20UML.svg) 
+[Project Part 3 UML Diagram](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/bce881452e12173fbd0059c28695f1b69418d0f5/doc/Project%20Part%203%20UML.svg) 
 
 # Project Part 2 - Preparation
 Deliverables:
