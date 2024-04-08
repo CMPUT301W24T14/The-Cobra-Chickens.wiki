@@ -7,7 +7,7 @@ Create an event management system where attendees check in using QR codes on the
 # Project Part 4 - Final Checkpoint
 Deliverables:
 
-[Product Backlog](https://github.com/orgs/CMPUT301W24T14/projects/1)
+[Product Backlog](https://github.com/orgs/CMPUT301W24T14/projects/1) - All stories in "Done", "Done and Created Tests", and "Done and Can't Create Test?" are complete.
 
 [Project Part 4 User Interface Mockup](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Full%20UI%20Mockup%20Part%204.png)
 
