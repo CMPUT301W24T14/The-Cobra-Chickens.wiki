@@ -15,6 +15,8 @@ Deliverables:
 
 [Project Part 4 UML Diagram](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Project_Part_4_UML_Diagram_301_Team14.png)
 
+One image is in the User Interface Mockup but is not rendering correctly 
+
 # Project Part 3 - Half-way Checkpoint
 Deliverables:
 
