@@ -103,5 +103,5 @@
 * Purpose: General check in and work period
 * What was done: US 01.08.01, US 01.07.01, US 01.01.02, US 01.04.01, US 01.05.01, US 01.09.01 
 * Remaining stories to be done by 04/07/2024 (having issues with notifications: US 01.03.01, US 02.03.01, half of US 01.05.01 (milestone part)
-# FINAL PROJECT TOUCH UPS + UML WORK SESSION: morning of 04/08/2024
+* FINAL PROJECT TOUCH UPS + UML WORK SESSION: morning of 04/08/2024
 * Attendees: Austin, Camille, Josiah, Priyanshu
