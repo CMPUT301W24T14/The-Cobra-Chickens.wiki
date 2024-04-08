@@ -9,7 +9,7 @@ Deliverables:
 
 [Product Backlog](https://github.com/orgs/CMPUT301W24T14/projects/1)
 
-[Project Part 4 User Interface Mockup]
+[Project Part 4 User Interface Mockup](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Full%20UI%20Mockup%20Part%204.png)
 
 [Project Part 4 Storyboard Sequences]
 
