@@ -15,9 +15,11 @@ Deliverables:
 
 [Project Part 4 UML Diagram](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Project_Part_4_UML_Diagram_301_Team14.png)
 
-One image is in the User Interface Mockup but is not rendering correctly 
+Issues:  
 
+One image is in the User Interface Mockup but is not rendering correctly. The [missing portion of the UI mockup](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Correct%20UI%20Mockup%20Profile.png) and the [missing image](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Correct%20Profile%20Image.png) have been uploaded to account for this. 
 # Project Part 3 - Half-way Checkpoint
+
 Deliverables:
 
 [Product Backlog](https://github.com/orgs/CMPUT301W24T14/projects/1)
