@@ -17,8 +17,7 @@ Deliverables:
 
 Issues:  
 
-One image is in the User Interface Mockup but is not rendering correctly. The [missing portion of the UI mockup](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Correct%20UI%20Mockup%20Profile.png) and the [missing image](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Correct%20Profile%20Image%20Actual.png) have been uploaded to account for this. 
-
+- One image is in the User Interface Mockup but is not rendering correctly. The [missing portion of the UI mockup](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Correct%20UI%20Mockup%20Profile.png) and the [missing image](https://raw.githubusercontent.com/CMPUT301W24T14/The-Cobra-Chickens/main/doc/Correct%20Profile%20Image%20Actual.png) have been uploaded to account for this. 
 - Push Notifications only work if event name is one word
 - Scan into admin using a qr code with text someword:admin, no spaces
 - Geo-location changes takes a second to work sometimes 
